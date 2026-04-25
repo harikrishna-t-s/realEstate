@@ -1,0 +1,49 @@
+{
+  "properties": [
+    {
+      "id": "prop_001",
+      "type": "house",
+      "title": "Modern Family Home",
+      "description": "Spacious 4-bedroom family home with open floor plan, modern kitchen, and large backyard. Perfect for families looking for comfort and style.",
+      "price": 450000,
+      "location": {
+        "city": "Springfield",
+        "state": "IL",
+        "address": "123 Oak Street",
+        "zipCode": "62701"
+      },
+      "specs": {
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "squareFeet": 2500,
+        "lotSize": 0.5,
+        "yearBuilt": 2018
+      },
+      "features": [
+        "Central Air Conditioning",
+        "Hardwood Floors",
+        "Garage",
+        "Fireplace",
+        "Smart Home System"
+      ],
+      "images": [
+        "images/prop_001_front.jpg",
+        "images/prop_001_living.jpg",
+        "images/prop_001_kitchen.jpg",
+        "images/prop_001_bedroom.jpg"
+      ],
+      "status": "available",
+      "listedDate": "2024-01-15",
+      "agent": {
+        "name": "John Smith",
+        "phone": "+1-555-0101",
+        "email": "john.smith@realestate.com"
+      }
+    }
+  ],
+  "metadata": {
+    "totalProperties": 6,
+    "lastUpdated": "2024-02-20",
+    "version": "1.0"
+  }
+}

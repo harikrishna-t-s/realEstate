@@ -1,0 +1,12 @@
+This is a placeholder file. Replace with actual property images.
+For production, add JPG or WebP images with the following specifications:
+- Format: JPG or WebP
+- Size: 1200x800px (16:10 aspect ratio)
+- File size: Under 500KB per image
+
+Image filenames should match the paths specified in data/properties.json:
+- images/prop_001_front.jpg
+- images/prop_001_living.jpg
+- images/prop_001_kitchen.jpg
+- images/prop_001_bedroom.jpg
+- etc.

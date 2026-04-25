@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View property details">
+  <title>Property Details</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Real Estate Listings</h1>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Back to Listings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <div id="property-detail" class="property-detail">
+        <div class="loading">Loading property details...</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2024 Real Estate Listings. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="utilities/logger.js"></script>
+  <script type="module" src="utilities/dataLoader.js"></script>
+  <script type="module" src="components/gallery.js"></script>
+  <script type="module" src="js/propertyDetail.js"></script>
+</body>
+</html>
