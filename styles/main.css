@@ -863,10 +863,15 @@ body {
 
 /* Responsive Adjustments */
 @media (max-width: 768px) {
+  .site-header {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.95);
+  }
+  
   .site-header .container {
     flex-direction: column;
     text-align: center;
-    gap: var(--spacing-sm);
+    gap: var(--spacing-md);
   }
   
   .site-title {
@@ -877,17 +882,22 @@ body {
   .site-nav {
     justify-content: center;
     width: 100%;
+    background-color: var(--color-gray-100);
+    padding: var(--spacing-xs);
+    border-radius: var(--border-radius-lg);
   }
   
   .nav-link {
     flex: 1;
     justify-content: center;
+    padding: var(--spacing-sm);
+    font-size: var(--font-size-sm);
   }
   
   .listings-header {
     flex-direction: column;
     align-items: flex-start;
-    gap: var(--spacing-sm);
+    gap: var(--spacing-md);
   }
   
   .listings-title {
@@ -896,21 +906,26 @@ body {
   
   .sort-controls {
     width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
     gap: var(--spacing-sm);
   }
   
   .sort-select {
-    width: 100%;
+    flex: 1;
+  }
+  
+  .filter-section {
+    padding: var(--spacing-lg);
   }
   
   .filter-actions {
-    flex-direction: column;
+    flex-direction: row;
   }
   
   .filter-actions .btn {
-    width: 100%;
+    flex: 1;
   }
   
   .property-detail-title {
@@ -951,11 +966,17 @@ body {
     animation: none;
     opacity: 1;
   }
+  
+  .info-section {
+    padding: var(--spacing-lg);
+  }
 }
 
 @media (max-width: 480px) {
   .site-header {
     padding: var(--spacing-md) 0;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.95);
   }
   
   .site-title {
@@ -968,31 +989,53 @@ body {
   
   .property-grid {
     grid-template-columns: 1fr;
-    gap: var(--spacing-md);
+    gap: var(--spacing-lg);
+  }
+  
+  .property-card {
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .property-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
   }
   
   .property-card-title {
-    font-size: var(--font-size-base);
-  }
-  
-  .property-card-price {
     font-size: var(--font-size-lg);
   }
   
+  .property-card-price {
+    font-size: var(--font-size-xl);
+  }
+  
   .property-card-specs {
-    gap: var(--spacing-xs);
+    gap: var(--spacing-sm);
   }
   
   .spec-item {
-    font-size: var(--font-size-xs);
+    font-size: var(--font-size-sm);
+  }
+  
+  .property-card-link {
+    padding: var(--spacing-lg);
+    font-size: var(--font-size-base);
   }
   
   .filter-section {
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-lg);
+  }
+  
+  .filter-input,
+  .filter-select {
     padding: var(--spacing-md);
   }
   
   .info-section {
-    padding: var(--spacing-md);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-lg);
   }
   
   .info-section h2 {
@@ -1000,17 +1043,17 @@ body {
   }
   
   .gallery-nav {
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     font-size: var(--font-size-lg);
   }
   
   .gallery-thumbnail {
-    flex: 0 0 60px;
+    flex: 0 0 65px;
   }
   
   .site-footer {
-    padding: var(--spacing-md) 0;
+    padding: var(--spacing-lg) 0;
   }
   
   .site-footer p {
@@ -1020,5 +1063,70 @@ body {
   .property-card {
     animation: none;
     opacity: 1;
+  }
+  
+  .sort-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .sort-select {
+    width: 100%;
+  }
+  
+  .filter-actions {
+    flex-direction: column;
+  }
+  
+  .filter-actions .btn {
+    width: 100%;
+  }
+  
+  /* Mobile-specific premium touches */
+  .property-card-image {
+    border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+  }
+  
+  .property-type-badge,
+  .property-status-badge {
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-size: 0.7rem;
+  }
+  
+  .property-card-content {
+    padding: var(--spacing-lg);
+  }
+  
+  .gallery-main {
+    border-radius: var(--border-radius-lg);
+  }
+  
+  .spec-item {
+    padding: var(--spacing-md);
+  }
+  
+  .features-list li {
+    padding: var(--spacing-md);
+  }
+  
+  .btn {
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+  
+  /* Touch feedback enhancement */
+  .property-card:active {
+    transform: scale(0.98);
+  }
+  
+  .btn:active {
+    transform: scale(0.97);
+  }
+  
+  .gallery-nav:active {
+    transform: translateY(-50%) scale(0.95);
+  }
+  
+  .gallery-thumbnail:active {
+    transform: scale(0.95);
   }
 }
